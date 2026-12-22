@@ -1,0 +1,4 @@
+Scenario,Affected Lines,Affected Share %,Projected Sales,Sales Uplift $,Projected Profit,Profit Uplift $,Profit Uplift %,Projected Margin %
+Cap discounts at 20% (static upper bound),1392,13.93,2516070.29,219150.8,505559.88,219150.8,76.52,20.09
+Cap discounts at 25% (static upper bound),1392,13.93,2479717.81,182798.32,469207.41,182798.32,63.82,18.92
+Cap discounts at 30% (static upper bound),1166,11.67,2443365.34,146445.85,432854.93,146445.85,51.13,17.72

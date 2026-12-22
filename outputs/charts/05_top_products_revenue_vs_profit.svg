@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" width="1040" height="480" role="img" aria-label="Top 10 Products by Revenue vs. Actual Profit Contribution">
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 18px; font-weight: 700; fill: #0F172A; }
+  .subtitle { font-size: 12.5px; font-weight: 400; fill: #64748B; }
+  .axis-label { font-size: 11px; fill: #475569; }
+  .tick { font-size: 10.5px; fill: #64748B; }
+  .value-label { font-size: 10.5px; font-weight: 600; fill: #0F172A; }
+  .panel-title { font-size: 12.5px; font-weight: 700; fill: #334155; }
+  .legend { font-size: 11px; fill: #475569; }
+  .footer { font-size: 10px; fill: #94A3B8; }
+</style>
+<rect x="0" y="0" width="1040" height="480" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="0" y="0" width="1040" height="4" rx="2" fill="#2563EB"/>
+<text x="28" y="34" class="title">Top 10 Products by Revenue vs. Actual Profit Contribution</text>
+<text x="28" y="54" class="subtitle">3 of the top 10 revenue products lose money; #1 Canon imageCLASS 2200 Advanced Copier drives $25.2K (40.9% margin)</text>
+<line x1="28" y1="68" x2="1012" y2="68" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="466" class="footer">Source: US Sample Superstore Dataset (Jan 2014 – Dec 2017, n = 9,993 cleaned order lines after removing 1 exact duplicate).</text>
+<text x="381" y="96" class="panel-title">Total Revenue ($)</text>
+<text x="747" y="96" class="panel-title">Total Profit ($)</text>
+<line x1="809.5" y1="108" x2="809.5" y2="418" stroke="#334155" stroke-width="1.2"/>
+<text x="365" y="127.5" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">1. Canon imageCLASS 2200 Advanced Copier</text>
+<rect x="381" y="115" width="215.6" height="17" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="602.6" y="127.5" class="tick" font-weight="600" fill="#475569">$61.6K</text>
+<rect x="809.5" y="115" width="157.5" height="17" rx="2.5" fill="#0D9488"/>
+<text x="973.0" y="127.5" class="tick" font-weight="600" fill="#0D9488">$25.2K</text>
+<rect x="28" y="139" width="984" height="31" fill="#F8FAFC"/>
+<text x="365" y="158.5" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">2. Fellowes PB500 Electric Punch Plastic Comb Bind…</text>
+<rect x="381" y="146" width="96.1" height="17" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="483.1" y="158.5" class="tick" font-weight="600" fill="#475569">$27.5K</text>
+<rect x="809.5" y="146" width="48.5" height="17" rx="2.5" fill="#0D9488"/>
+<text x="864.0" y="158.5" class="tick" font-weight="600" fill="#0D9488">$7.8K</text>
+<text x="365" y="189.5" text-anchor="end" class="axis-label" font-weight="700" fill="#DC2626">3. Cisco TelePresence System EX90 Videoconferencin…</text>
+<rect x="381" y="177" width="79.2" height="17" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="466.2" y="189.5" class="tick" font-weight="600" fill="#475569">$22.6K</text>
+<rect x="798.2" y="177" width="11.3" height="17" rx="2.5" fill="#DC2626"/>
+<text x="815.5" y="189.5" class="tick" font-weight="700" fill="#DC2626">-$1.8K</text>
+<rect x="28" y="201" width="984" height="31" fill="#F8FAFC"/>
+<text x="365" y="220.5" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">4. HON 5400 Series Task Chairs for Big and Tall</text>
+<rect x="381" y="208" width="76.5" height="17" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="463.5" y="220.5" class="tick" font-weight="600" fill="#475569">$21.9K</text>
+<rect x="809.5" y="208" width="2.0" height="17" rx="2.5" fill="#0D9488"/>
+<text x="817.5" y="220.5" class="tick" font-weight="600" fill="#0D9488">$0</text>
+<text x="365" y="251.5" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">5. GBC DocuBind TL300 Electric Binding System</text>
+<rect x="381" y="239" width="69.4" height="17" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="456.4" y="251.5" class="tick" font-weight="600" fill="#475569">$19.8K</text>
+<rect x="809.5" y="239" width="14.0" height="17" rx="2.5" fill="#0D9488"/>
+<text x="829.5" y="251.5" class="tick" font-weight="600" fill="#0D9488">$2.2K</text>
+<rect x="28" y="263" width="984" height="31" fill="#F8FAFC"/>
+<text x="365" y="282.5" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">6. GBC Ibimaster 500 Manual ProClick Binding System</text>
+<rect x="381" y="270" width="66.6" height="17" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="453.6" y="282.5" class="tick" font-weight="600" fill="#475569">$19.0K</text>
+<rect x="809.5" y="270" width="4.8" height="17" rx="2.5" fill="#0D9488"/>
+<text x="820.3" y="282.5" class="tick" font-weight="600" fill="#0D9488">$761</text>
+<text x="365" y="313.5" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">7. Hewlett Packard LaserJet 3310 Copier</text>
+<rect x="381" y="301" width="65.9" height="17" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="452.9" y="313.5" class="tick" font-weight="600" fill="#475569">$18.8K</text>
+<rect x="809.5" y="301" width="43.6" height="17" rx="2.5" fill="#0D9488"/>
+<text x="859.1" y="313.5" class="tick" font-weight="600" fill="#0D9488">$7.0K</text>
+<rect x="28" y="325" width="984" height="31" fill="#F8FAFC"/>
+<text x="365" y="344.5" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">8. HP Designjet T520 Inkjet Large Format Printer -…</text>
+<rect x="381" y="332" width="64.3" height="17" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="451.3" y="344.5" class="tick" font-weight="600" fill="#475569">$18.4K</text>
+<rect x="809.5" y="332" width="25.6" height="17" rx="2.5" fill="#0D9488"/>
+<text x="841.1" y="344.5" class="tick" font-weight="600" fill="#0D9488">$4.1K</text>
+<text x="365" y="375.5" text-anchor="end" class="axis-label" font-weight="700" fill="#DC2626">9. GBC DocuBind P400 Electric Binding System</text>
+<rect x="381" y="363" width="62.9" height="17" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="449.9" y="375.5" class="tick" font-weight="600" fill="#475569">$18.0K</text>
+<rect x="797.8" y="363" width="11.7" height="17" rx="2.5" fill="#DC2626"/>
+<text x="815.5" y="375.5" class="tick" font-weight="700" fill="#DC2626">-$1.9K</text>
+<rect x="28" y="387" width="984" height="31" fill="#F8FAFC"/>
+<text x="365" y="406.5" text-anchor="end" class="axis-label" font-weight="700" fill="#DC2626">10. High Speed Automatic Electric Letter Opener</text>
+<rect x="381" y="394" width="59.6" height="17" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="446.6" y="406.5" class="tick" font-weight="600" fill="#475569">$17.0K</text>
+<rect x="807.9" y="394" width="2.0" height="17" rx="2.5" fill="#DC2626"/>
+<text x="815.5" y="406.5" class="tick" font-weight="700" fill="#DC2626">-$262</text>
+<text x="381.0" y="434" text-anchor="middle" class="tick">$0</text>
+<text x="451.0" y="434" text-anchor="middle" class="tick">$20.0K</text>
+<text x="521.0" y="434" text-anchor="middle" class="tick">$40.0K</text>
+<text x="591.0" y="434" text-anchor="middle" class="tick">$60.0K</text>
+<text x="747.0" y="434" text-anchor="middle" class="tick">-$10.0K</text>
+<text x="809.5" y="434" text-anchor="middle" class="tick">$0</text>
+<text x="903.3" y="434" text-anchor="middle" class="tick">$15.0K</text>
+<text x="997.0" y="434" text-anchor="middle" class="tick">$30.0K</text>
+</svg>

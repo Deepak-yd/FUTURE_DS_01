@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 620" width="1040" height="620" role="img" aria-label="Sub-Category Profitability vs. Revenue (All 17 Sub-Categories)">
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 18px; font-weight: 700; fill: #0F172A; }
+  .subtitle { font-size: 12.5px; font-weight: 400; fill: #64748B; }
+  .axis-label { font-size: 11px; fill: #475569; }
+  .tick { font-size: 10.5px; fill: #64748B; }
+  .value-label { font-size: 10.5px; font-weight: 600; fill: #0F172A; }
+  .panel-title { font-size: 12.5px; font-weight: 700; fill: #334155; }
+  .legend { font-size: 11px; fill: #475569; }
+  .footer { font-size: 10px; fill: #94A3B8; }
+</style>
+<rect x="0" y="0" width="1040" height="620" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="0" y="0" width="1040" height="4" rx="2" fill="#2563EB"/>
+<text x="28" y="34" class="title">Sub-Category Profitability vs. Revenue (All 17 Sub-Categories)</text>
+<text x="28" y="54" class="subtitle">Copiers, Phones, and Accessories generate 49.6% of total profit; Supplies, Bookcases, Tables post net losses</text>
+<line x1="28" y1="68" x2="1012" y2="68" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="606" class="footer">Source: US Sample Superstore Dataset (Jan 2014 – Dec 2017, n = 9,993 cleaned order lines after removing 1 exact duplicate).</text>
+<text x="153" y="92" class="panel-title">Total Revenue ($)</text>
+<text x="528" y="92" class="panel-title">Total Profit ($) &amp; Margin %</text>
+<rect x="680" y="30" width="11" height="10" rx="2" fill="#2563EB"/>
+<text x="695" y="39" class="legend">Technology</text>
+<rect x="775" y="30" width="11" height="10" rx="2" fill="#0D9488"/>
+<text x="790" y="39" class="legend">Office Supplies</text>
+<rect x="895" y="30" width="11" height="10" rx="2" fill="#D97706"/>
+<text x="910" y="39" class="legend">Furniture</text>
+<line x1="635.4" y1="104" x2="635.4" y2="546" stroke="#334155" stroke-width="1.2"/>
+<line x1="549.5" y1="104" x2="549.5" y2="546" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="549.5" y="562" text-anchor="middle" class="tick">-$20.0K</text>
+<text x="635.4" y="562" text-anchor="middle" class="tick">$0</text>
+<line x1="721.2" y1="104" x2="721.2" y2="546" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="721.2" y="562" text-anchor="middle" class="tick">$20.0K</text>
+<line x1="807.1" y1="104" x2="807.1" y2="546" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="807.1" y="562" text-anchor="middle" class="tick">$40.0K</text>
+<line x1="893.0" y1="104" x2="893.0" y2="546" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="893.0" y="562" text-anchor="middle" class="tick">$60.0K</text>
+<line x1="153.0" y1="104" x2="153.0" y2="546" stroke="#E2E8F0" stroke-dasharray=""/>
+<text x="153.0" y="562" text-anchor="middle" class="tick">$0</text>
+<line x1="223.0" y1="104" x2="223.0" y2="546" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="223.0" y="562" text-anchor="middle" class="tick">$100.0K</text>
+<line x1="293.0" y1="104" x2="293.0" y2="546" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="293.0" y="562" text-anchor="middle" class="tick">$200.0K</text>
+<line x1="363.0" y1="104" x2="363.0" y2="546" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="363.0" y="562" text-anchor="middle" class="tick">$300.0K</text>
+<line x1="433.0" y1="104" x2="433.0" y2="546" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="433.0" y="562" text-anchor="middle" class="tick">$400.0K</text>
+<text x="143" y="121" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Copiers</text>
+<rect x="153" y="110" width="104.7" height="14" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="263.7" y="121" class="tick" font-weight="600" fill="#475569">$149.5K</text>
+<rect x="635.4" y="110" width="238.8" height="14" rx="2.5" fill="#059669"/>
+<text x="880.2" y="121" class="tick" font-weight="600" fill="#0F172A">$55.6K  (+37.2%)</text>
+<rect x="28" y="130" width="984" height="26" fill="#F8FAFC"/>
+<text x="143" y="147" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Phones</text>
+<rect x="153" y="136" width="231.0" height="14" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="390.0" y="147" class="tick" font-weight="600" fill="#475569">$330.0K</text>
+<rect x="635.4" y="136" width="191.2" height="14" rx="2.5" fill="#0D9488"/>
+<text x="832.5" y="147" class="tick" font-weight="600" fill="#0F172A">$44.5K  (+13.5%)</text>
+<text x="143" y="173" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Accessories</text>
+<rect x="153" y="162" width="117.2" height="14" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="276.2" y="173" class="tick" font-weight="600" fill="#475569">$167.4K</text>
+<rect x="635.4" y="162" width="180.1" height="14" rx="2.5" fill="#059669"/>
+<text x="821.4" y="173" class="tick" font-weight="600" fill="#0F172A">$41.9K  (+25.1%)</text>
+<rect x="28" y="182" width="984" height="26" fill="#F8FAFC"/>
+<text x="143" y="199" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Paper</text>
+<rect x="153" y="188" width="54.9" height="14" rx="2.5" fill="#0D9488" opacity="0.82"/>
+<text x="213.9" y="199" class="tick" font-weight="600" fill="#475569">$78.5K</text>
+<rect x="635.4" y="188" width="146.2" height="14" rx="2.5" fill="#059669"/>
+<text x="787.6" y="199" class="tick" font-weight="600" fill="#0F172A">$34.1K  (+43.4%)</text>
+<text x="143" y="225" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Binders</text>
+<rect x="153" y="214" width="142.4" height="14" rx="2.5" fill="#0D9488" opacity="0.82"/>
+<text x="301.4" y="225" class="tick" font-weight="600" fill="#475569">$203.4K</text>
+<rect x="635.4" y="214" width="129.8" height="14" rx="2.5" fill="#0D9488"/>
+<text x="771.1" y="225" class="tick" font-weight="600" fill="#0F172A">$30.2K  (+14.9%)</text>
+<rect x="28" y="234" width="984" height="26" fill="#F8FAFC"/>
+<text x="143" y="251" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Chairs</text>
+<rect x="153" y="240" width="229.7" height="14" rx="2.5" fill="#D97706" opacity="0.82"/>
+<text x="388.7" y="251" class="tick" font-weight="600" fill="#475569">$328.2K</text>
+<rect x="635.4" y="240" width="114.2" height="14" rx="2.5" fill="#0D9488"/>
+<text x="755.6" y="251" class="tick" font-weight="600" fill="#0F172A">$26.6K  (+8.1%)</text>
+<text x="143" y="277" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Storage</text>
+<rect x="153" y="266" width="156.7" height="14" rx="2.5" fill="#0D9488" opacity="0.82"/>
+<text x="315.7" y="277" class="tick" font-weight="600" fill="#475569">$223.8K</text>
+<rect x="635.4" y="266" width="91.4" height="14" rx="2.5" fill="#0D9488"/>
+<text x="732.7" y="277" class="tick" font-weight="600" fill="#0F172A">$21.3K  (+9.5%)</text>
+<rect x="28" y="286" width="984" height="26" fill="#F8FAFC"/>
+<text x="143" y="303" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Appliances</text>
+<rect x="153" y="292" width="75.3" height="14" rx="2.5" fill="#0D9488" opacity="0.82"/>
+<text x="234.3" y="303" class="tick" font-weight="600" fill="#475569">$107.5K</text>
+<rect x="635.4" y="292" width="77.9" height="14" rx="2.5" fill="#0D9488"/>
+<text x="719.2" y="303" class="tick" font-weight="600" fill="#0F172A">$18.1K  (+16.9%)</text>
+<text x="143" y="329" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Furnishings</text>
+<rect x="153" y="318" width="64.2" height="14" rx="2.5" fill="#D97706" opacity="0.82"/>
+<text x="223.2" y="329" class="tick" font-weight="600" fill="#475569">$91.7K</text>
+<rect x="635.4" y="318" width="56.1" height="14" rx="2.5" fill="#0D9488"/>
+<text x="697.4" y="329" class="tick" font-weight="600" fill="#0F172A">$13.1K  (+14.2%)</text>
+<rect x="28" y="338" width="984" height="26" fill="#F8FAFC"/>
+<text x="143" y="355" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Envelopes</text>
+<rect x="153" y="344" width="11.5" height="14" rx="2.5" fill="#0D9488" opacity="0.82"/>
+<text x="170.5" y="355" class="tick" font-weight="600" fill="#475569">$16.5K</text>
+<rect x="635.4" y="344" width="29.9" height="14" rx="2.5" fill="#059669"/>
+<text x="671.3" y="355" class="tick" font-weight="600" fill="#0F172A">$7.0K  (+42.3%)</text>
+<text x="143" y="381" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Art</text>
+<rect x="153" y="370" width="19.0" height="14" rx="2.5" fill="#0D9488" opacity="0.82"/>
+<text x="178.0" y="381" class="tick" font-weight="600" fill="#475569">$27.1K</text>
+<rect x="635.4" y="370" width="28.0" height="14" rx="2.5" fill="#0D9488"/>
+<text x="669.4" y="381" class="tick" font-weight="600" fill="#0F172A">$6.5K  (+24.1%)</text>
+<rect x="28" y="390" width="984" height="26" fill="#F8FAFC"/>
+<text x="143" y="407" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Labels</text>
+<rect x="153" y="396" width="8.7" height="14" rx="2.5" fill="#0D9488" opacity="0.82"/>
+<text x="167.7" y="407" class="tick" font-weight="600" fill="#475569">$12.5K</text>
+<rect x="635.4" y="396" width="23.8" height="14" rx="2.5" fill="#059669"/>
+<text x="665.2" y="407" class="tick" font-weight="600" fill="#0F172A">$5.5K  (+44.4%)</text>
+<text x="143" y="433" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Machines</text>
+<rect x="153" y="422" width="132.5" height="14" rx="2.5" fill="#2563EB" opacity="0.82"/>
+<text x="291.5" y="433" class="tick" font-weight="600" fill="#475569">$189.2K</text>
+<rect x="635.4" y="422" width="14.5" height="14" rx="2.5" fill="#0D9488"/>
+<text x="655.9" y="433" class="tick" font-weight="600" fill="#0F172A">$3.4K  (+1.8%)</text>
+<rect x="28" y="442" width="984" height="26" fill="#F8FAFC"/>
+<text x="143" y="459" text-anchor="end" class="axis-label" font-weight="500" fill="#0F172A">Fasteners</text>
+<rect x="153" y="448" width="2.1" height="14" rx="2.5" fill="#0D9488" opacity="0.82"/>
+<text x="161.1" y="459" class="tick" font-weight="600" fill="#475569">$3.0K</text>
+<rect x="635.4" y="448" width="4.1" height="14" rx="2.5" fill="#059669"/>
+<text x="645.4" y="459" class="tick" font-weight="600" fill="#0F172A">$950  (+31.4%)</text>
+<text x="143" y="485" text-anchor="end" class="axis-label" font-weight="700" fill="#DC2626">Supplies</text>
+<rect x="153" y="474" width="32.7" height="14" rx="2.5" fill="#0D9488" opacity="0.82"/>
+<text x="191.7" y="485" class="tick" font-weight="600" fill="#475569">$46.7K</text>
+<rect x="630.2" y="474" width="5.1" height="14" rx="2.5" fill="#DC2626"/>
+<text x="641.4" y="485" class="tick" font-weight="700" fill="#DC2626">-$1.2K  (-2.5%)</text>
+<rect x="28" y="494" width="984" height="26" fill="#F8FAFC"/>
+<text x="143" y="511" text-anchor="end" class="axis-label" font-weight="700" fill="#DC2626">Bookcases</text>
+<rect x="153" y="500" width="80.4" height="14" rx="2.5" fill="#D97706" opacity="0.82"/>
+<text x="239.4" y="511" class="tick" font-weight="600" fill="#475569">$114.9K</text>
+<rect x="620.4" y="500" width="14.9" height="14" rx="2.5" fill="#DC2626"/>
+<text x="641.4" y="511" class="tick" font-weight="700" fill="#DC2626">-$3.5K  (-3.0%)</text>
+<text x="143" y="537" text-anchor="end" class="axis-label" font-weight="700" fill="#DC2626">Tables</text>
+<rect x="153" y="526" width="144.9" height="14" rx="2.5" fill="#D97706" opacity="0.82"/>
+<text x="303.9" y="537" class="tick" font-weight="600" fill="#475569">$207.0K</text>
+<rect x="559.2" y="526" width="76.1" height="14" rx="2.5" fill="#DC2626"/>
+<text x="641.4" y="537" class="tick" font-weight="700" fill="#DC2626">-$17.7K  (-8.6%)</text>
+<text x="1012" y="580" text-anchor="end" class="tick" fill="#64748B">Note: Color in Profit panel = Green (≥25% margin), Teal (0–25%), Red (&lt;0% net loss)</text>
+</svg>

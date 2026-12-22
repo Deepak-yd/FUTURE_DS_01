@@ -1,0 +1,89 @@
+{
+  "rawRows": 9994,
+  "wrongColumnCountDropped": 0,
+  "invalidDateDropped": 0,
+  "shipBeforeOrderDropped": 0,
+  "invalidNumericDropped": 0,
+  "exactDuplicatesDropped": 1,
+  "splitOrderProductLinesRetained": 7,
+  "nbspChars": 427,
+  "cp1252ControlChars": 86,
+  "whitespaceCollapsed": 48,
+  "textFieldsNormalized": 316,
+  "productNameRowsCleaned": 316,
+  "postalCodesZeroPadded": 438,
+  "datesConvertedToISO": 19988,
+  "cleanedRows": 9993,
+  "rawTotalSales": 2297200.86,
+  "rawTotalProfit": 286397.02,
+  "rawTotalQty": 37873,
+  "productIdCollisionsCount": 32,
+  "productNamesWithMultipleIds": 16,
+  "splitOrderProductPairs": [
+    {
+      "originalRowId": "351",
+      "retainedRowId": "353",
+      "orderId": "CA-2016-129714",
+      "productId": "OFF-PA-10001970",
+      "sales": 49.12,
+      "quantity": 4
+    },
+    {
+      "originalRowId": "431",
+      "retainedRowId": "432",
+      "orderId": "US-2016-123750",
+      "productId": "TEC-AC-10004659",
+      "sales": 291.96,
+      "quantity": 5
+    },
+    {
+      "originalRowId": "1301",
+      "retainedRowId": "1302",
+      "orderId": "CA-2016-137043",
+      "productId": "FUR-FU-10003664",
+      "sales": 286.38,
+      "quantity": 3
+    },
+    {
+      "originalRowId": "3184",
+      "retainedRowId": "3185",
+      "orderId": "CA-2017-152912",
+      "productId": "OFF-ST-10003208",
+      "sales": 544.38,
+      "quantity": 3
+    },
+    {
+      "originalRowId": "6499",
+      "retainedRowId": "6501",
+      "orderId": "CA-2015-103135",
+      "productId": "OFF-BI-10000069",
+      "sales": 90.06,
+      "quantity": 6
+    },
+    {
+      "originalRowId": "7882",
+      "retainedRowId": "7883",
+      "orderId": "CA-2017-118017",
+      "productId": "TEC-AC-10002006",
+      "sales": 102.34,
+      "quantity": 8
+    },
+    {
+      "originalRowId": "9169",
+      "retainedRowId": "9170",
+      "orderId": "CA-2016-140571",
+      "productId": "OFF-PA-10001954",
+      "sales": 45.68,
+      "quantity": 2
+    }
+  ],
+  "droppedRows": [
+    {
+      "rawRowIndex": 3408,
+      "rowId": "3407",
+      "orderId": "US-2014-150119",
+      "productId": "FUR-CH-10002965",
+      "reason": "Exact duplicate of Row ID 3406 (Sales=281.37, Qty=2, Discount=0.3, Profit=-12.06)"
+    }
+  ]
+}

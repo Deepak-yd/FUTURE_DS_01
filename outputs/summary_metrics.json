@@ -1,0 +1,929 @@
+{
+  "dataset": {
+    "sourceFile": "Sample - Superstore.csv",
+    "dateRange": {
+      "start": "2014-01-03",
+      "end": "2017-12-30"
+    },
+    "rawRows": 9994,
+    "cleanedRows": 9993,
+    "droppedRows": 1
+  },
+  "cleaning": {
+    "rawRows": 9994,
+    "wrongColumnCountDropped": 0,
+    "invalidDateDropped": 0,
+    "shipBeforeOrderDropped": 0,
+    "invalidNumericDropped": 0,
+    "exactDuplicatesDropped": 1,
+    "splitOrderProductLinesRetained": 7,
+    "nbspChars": 427,
+    "cp1252ControlChars": 86,
+    "whitespaceCollapsed": 48,
+    "textFieldsNormalized": 316,
+    "productNameRowsCleaned": 316,
+    "postalCodesZeroPadded": 438,
+    "datesConvertedToISO": 19988,
+    "cleanedRows": 9993,
+    "rawTotalSales": 2297200.86,
+    "rawTotalProfit": 286397.02,
+    "rawTotalQty": 37873,
+    "productIdCollisionsCount": 32,
+    "productNamesWithMultipleIds": 16,
+    "splitOrderProductPairs": [
+      {
+        "originalRowId": "351",
+        "retainedRowId": "353",
+        "orderId": "CA-2016-129714",
+        "productId": "OFF-PA-10001970",
+        "sales": 49.12,
+        "quantity": 4
+      },
+      {
+        "originalRowId": "431",
+        "retainedRowId": "432",
+        "orderId": "US-2016-123750",
+        "productId": "TEC-AC-10004659",
+        "sales": 291.96,
+        "quantity": 5
+      },
+      {
+        "originalRowId": "1301",
+        "retainedRowId": "1302",
+        "orderId": "CA-2016-137043",
+        "productId": "FUR-FU-10003664",
+        "sales": 286.38,
+        "quantity": 3
+      },
+      {
+        "originalRowId": "3184",
+        "retainedRowId": "3185",
+        "orderId": "CA-2017-152912",
+        "productId": "OFF-ST-10003208",
+        "sales": 544.38,
+        "quantity": 3
+      },
+      {
+        "originalRowId": "6499",
+        "retainedRowId": "6501",
+        "orderId": "CA-2015-103135",
+        "productId": "OFF-BI-10000069",
+        "sales": 90.06,
+        "quantity": 6
+      },
+      {
+        "originalRowId": "7882",
+        "retainedRowId": "7883",
+        "orderId": "CA-2017-118017",
+        "productId": "TEC-AC-10002006",
+        "sales": 102.34,
+        "quantity": 8
+      },
+      {
+        "originalRowId": "9169",
+        "retainedRowId": "9170",
+        "orderId": "CA-2016-140571",
+        "productId": "OFF-PA-10001954",
+        "sales": 45.68,
+        "quantity": 2
+      }
+    ]
+  },
+  "kpis": {
+    "totalSales": 2296919.49,
+    "totalProfit": 286409.08,
+    "overallMarginPct": 12.47,
+    "totalOrders": 5009,
+    "totalUnits": 37871,
+    "uniqueCustomers": 793,
+    "uniqueProducts": 1850,
+    "uniqueProductIds": 1862,
+    "uniqueStates": 49,
+    "uniqueCities": 604,
+    "avgOrderValue": 458.56,
+    "revenuePerCustomer": 2896.49,
+    "totalPreDiscountSales": 2863533.08,
+    "totalDiscountGiven": 566613.59,
+    "avgDiscountPct": 15.62,
+    "weightedDiscountPct": 19.79,
+    "lossLineCount": 1870,
+    "lossLineSharePct": 18.71,
+    "totalLossDollars": -156119.23,
+    "avgShipDays": 3.96,
+    "revenueCAGR2014_2017Pct": 14.85,
+    "profitCAGR2014_2017Pct": 23.54,
+    "top20PctProductsRevenueSharePct": 76.84,
+    "top20PctCustomersRevenueSharePct": 48.14
+  },
+  "yearly": [
+    {
+      "year": 2014,
+      "sales": 483966.13,
+      "profit": 49556.03,
+      "marginPct": 10.24,
+      "orders": 969,
+      "customers": 595,
+      "units": 7579,
+      "avgOrderValue": 499.45,
+      "avgDiscountPct": 15.82,
+      "salesYoYPct": null,
+      "profitYoYPct": null
+    },
+    {
+      "year": 2015,
+      "sales": 470532.51,
+      "profit": 61618.6,
+      "marginPct": 13.1,
+      "orders": 1038,
+      "customers": 573,
+      "units": 7979,
+      "avgOrderValue": 453.31,
+      "avgDiscountPct": 15.56,
+      "salesYoYPct": -2.78,
+      "profitYoYPct": 24.34
+    },
+    {
+      "year": 2016,
+      "sales": 609205.6,
+      "profit": 81795.17,
+      "marginPct": 13.43,
+      "orders": 1315,
+      "customers": 638,
+      "units": 9837,
+      "avgOrderValue": 463.27,
+      "avgDiscountPct": 15.47,
+      "salesYoYPct": 29.47,
+      "profitYoYPct": 32.74
+    },
+    {
+      "year": 2017,
+      "sales": 733215.26,
+      "profit": 93439.27,
+      "marginPct": 12.74,
+      "orders": 1687,
+      "customers": 693,
+      "units": 12476,
+      "avgOrderValue": 434.63,
+      "avgDiscountPct": 15.65,
+      "salesYoYPct": 20.36,
+      "profitYoYPct": 14.24
+    }
+  ],
+  "categories": [
+    {
+      "name": "Technology",
+      "sales": 836154.03,
+      "profit": 145454.95,
+      "marginPct": 17.4,
+      "salesSharePct": 36.4,
+      "profitSharePct": 50.79,
+      "avgDiscountPct": 13.23,
+      "lossRatePct": 14.67,
+      "orders": 1544,
+      "units": 6939
+    },
+    {
+      "name": "Furniture",
+      "sales": 741718.42,
+      "profit": 18463.33,
+      "marginPct": 2.49,
+      "salesSharePct": 32.29,
+      "profitSharePct": 6.45,
+      "avgDiscountPct": 17.39,
+      "lossRatePct": 33.63,
+      "orders": 1764,
+      "units": 8026
+    },
+    {
+      "name": "Office Supplies",
+      "sales": 719047.03,
+      "profit": 122490.8,
+      "marginPct": 17.04,
+      "salesSharePct": 31.3,
+      "profitSharePct": 42.77,
+      "avgDiscountPct": 15.73,
+      "lossRatePct": 14.7,
+      "orders": 3742,
+      "units": 22906
+    }
+  ],
+  "regions": [
+    {
+      "name": "West",
+      "sales": 725457.82,
+      "profit": 108418.45,
+      "marginPct": 14.94,
+      "salesSharePct": 31.58,
+      "profitSharePct": 37.85,
+      "avgDiscountPct": 10.93,
+      "lossRatePct": 9.93,
+      "orders": 1611,
+      "customers": 686
+    },
+    {
+      "name": "East",
+      "sales": 678499.87,
+      "profit": 91534.84,
+      "marginPct": 13.49,
+      "salesSharePct": 29.54,
+      "profitSharePct": 31.96,
+      "avgDiscountPct": 14.53,
+      "lossRatePct": 19.39,
+      "orders": 1401,
+      "customers": 674
+    },
+    {
+      "name": "Central",
+      "sales": 501239.89,
+      "profit": 39706.36,
+      "marginPct": 7.92,
+      "salesSharePct": 21.82,
+      "profitSharePct": 13.86,
+      "avgDiscountPct": 24.04,
+      "lossRatePct": 31.9,
+      "orders": 1175,
+      "customers": 629
+    },
+    {
+      "name": "South",
+      "sales": 391721.91,
+      "profit": 46749.43,
+      "marginPct": 11.93,
+      "salesSharePct": 17.05,
+      "profitSharePct": 16.32,
+      "avgDiscountPct": 14.73,
+      "lossRatePct": 15.99,
+      "orders": 822,
+      "customers": 512
+    }
+  ],
+  "segments": [
+    {
+      "name": "Consumer",
+      "sales": 1161401.34,
+      "profit": 134119.21,
+      "marginPct": 11.55,
+      "salesSharePct": 50.56,
+      "orders": 2586,
+      "customers": 409,
+      "avgOrderValue": 449.11
+    },
+    {
+      "name": "Corporate",
+      "sales": 706146.37,
+      "profit": 91979.13,
+      "marginPct": 13.03,
+      "salesSharePct": 30.74,
+      "orders": 1514,
+      "customers": 236,
+      "avgOrderValue": 466.41
+    },
+    {
+      "name": "Home Office",
+      "sales": 429371.78,
+      "profit": 60310.74,
+      "marginPct": 14.05,
+      "salesSharePct": 18.69,
+      "orders": 909,
+      "customers": 148,
+      "avgOrderValue": 472.36
+    }
+  ],
+  "shipModes": [
+    {
+      "name": "Standard Class",
+      "orders": 2994,
+      "lineItems": 5967,
+      "sales": 1357934.37,
+      "profit": 164100.85,
+      "marginPct": 12.08,
+      "avgShipDays": 5.01
+    },
+    {
+      "name": "Second Class",
+      "orders": 964,
+      "lineItems": 1945,
+      "sales": 459193.57,
+      "profit": 57446.64,
+      "marginPct": 12.51,
+      "avgShipDays": 3.24
+    },
+    {
+      "name": "First Class",
+      "orders": 787,
+      "lineItems": 1538,
+      "sales": 351428.42,
+      "profit": 48969.84,
+      "marginPct": 13.93,
+      "avgShipDays": 2.18
+    },
+    {
+      "name": "Same Day",
+      "orders": 264,
+      "lineItems": 543,
+      "sales": 128363.13,
+      "profit": 15891.76,
+      "marginPct": 12.38,
+      "avgShipDays": 0.04
+    }
+  ],
+  "subCategories": [
+    {
+      "name": "Copiers",
+      "category": "Technology",
+      "sales": 149528.03,
+      "profit": 55617.82,
+      "marginPct": 37.2,
+      "units": 234,
+      "avgDiscountPct": 16.18,
+      "lossRatePct": 0
+    },
+    {
+      "name": "Phones",
+      "category": "Technology",
+      "sales": 330007.05,
+      "profit": 44515.73,
+      "marginPct": 13.49,
+      "units": 3289,
+      "avgDiscountPct": 15.46,
+      "lossRatePct": 15.3
+    },
+    {
+      "name": "Accessories",
+      "category": "Technology",
+      "sales": 167380.32,
+      "profit": 41936.64,
+      "marginPct": 25.05,
+      "units": 2976,
+      "avgDiscountPct": 7.85,
+      "lossRatePct": 11.74
+    },
+    {
+      "name": "Paper",
+      "category": "Office Supplies",
+      "sales": 78479.21,
+      "profit": 34053.57,
+      "marginPct": 43.39,
+      "units": 5178,
+      "avgDiscountPct": 7.49,
+      "lossRatePct": 0
+    },
+    {
+      "name": "Binders",
+      "category": "Office Supplies",
+      "sales": 203412.73,
+      "profit": 30221.76,
+      "marginPct": 14.86,
+      "units": 5974,
+      "avgDiscountPct": 37.23,
+      "lossRatePct": 40.25
+    },
+    {
+      "name": "Chairs",
+      "category": "Furniture",
+      "sales": 328167.73,
+      "profit": 26602.23,
+      "marginPct": 8.11,
+      "units": 2354,
+      "avgDiscountPct": 17,
+      "lossRatePct": 37.99
+    },
+    {
+      "name": "Storage",
+      "category": "Office Supplies",
+      "sales": 223843.61,
+      "profit": 21278.83,
+      "marginPct": 9.51,
+      "units": 3158,
+      "avgDiscountPct": 7.47,
+      "lossRatePct": 19.03
+    },
+    {
+      "name": "Appliances",
+      "category": "Office Supplies",
+      "sales": 107532.16,
+      "profit": 18138.01,
+      "marginPct": 16.87,
+      "units": 1729,
+      "avgDiscountPct": 16.65,
+      "lossRatePct": 14.38
+    },
+    {
+      "name": "Furnishings",
+      "category": "Furniture",
+      "sales": 91705.16,
+      "profit": 13059.14,
+      "marginPct": 14.24,
+      "units": 3563,
+      "avgDiscountPct": 13.83,
+      "lossRatePct": 17.45
+    },
+    {
+      "name": "Envelopes",
+      "category": "Office Supplies",
+      "sales": 16476.4,
+      "profit": 6964.18,
+      "marginPct": 42.27,
+      "units": 906,
+      "avgDiscountPct": 8.03,
+      "lossRatePct": 0
+    },
+    {
+      "name": "Art",
+      "category": "Office Supplies",
+      "sales": 27118.79,
+      "profit": 6527.79,
+      "marginPct": 24.07,
+      "units": 3000,
+      "avgDiscountPct": 7.49,
+      "lossRatePct": 0
+    },
+    {
+      "name": "Labels",
+      "category": "Office Supplies",
+      "sales": 12486.31,
+      "profit": 5546.25,
+      "marginPct": 44.42,
+      "units": 1400,
+      "avgDiscountPct": 6.87,
+      "lossRatePct": 0
+    },
+    {
+      "name": "Machines",
+      "category": "Technology",
+      "sales": 189238.63,
+      "profit": 3384.76,
+      "marginPct": 1.79,
+      "units": 440,
+      "avgDiscountPct": 30.61,
+      "lossRatePct": 38.26
+    },
+    {
+      "name": "Fasteners",
+      "category": "Office Supplies",
+      "sales": 3024.28,
+      "profit": 949.52,
+      "marginPct": 31.4,
+      "units": 914,
+      "avgDiscountPct": 8.2,
+      "lossRatePct": 5.53
+    },
+    {
+      "name": "Supplies",
+      "category": "Office Supplies",
+      "sales": 46673.54,
+      "profit": -1189.1,
+      "marginPct": -2.55,
+      "units": 647,
+      "avgDiscountPct": 7.68,
+      "lossRatePct": 17.37
+    },
+    {
+      "name": "Bookcases",
+      "category": "Furniture",
+      "sales": 114880,
+      "profit": -3472.56,
+      "marginPct": -3.02,
+      "units": 868,
+      "avgDiscountPct": 21.11,
+      "lossRatePct": 47.81
+    },
+    {
+      "name": "Tables",
+      "category": "Furniture",
+      "sales": 206965.53,
+      "profit": -17725.48,
+      "marginPct": -8.56,
+      "units": 1241,
+      "avgDiscountPct": 26.13,
+      "lossRatePct": 63.64
+    }
+  ],
+  "top5StatesSales": [
+    {
+      "state": "California",
+      "region": "West",
+      "sales": 457687.63,
+      "profit": 76381.39,
+      "marginPct": 16.69
+    },
+    {
+      "state": "New York",
+      "region": "East",
+      "sales": 310876.27,
+      "profit": 74038.55,
+      "marginPct": 23.82
+    },
+    {
+      "state": "Texas",
+      "region": "Central",
+      "sales": 170188.05,
+      "profit": -25729.36,
+      "marginPct": -15.12
+    },
+    {
+      "state": "Washington",
+      "region": "West",
+      "sales": 138641.27,
+      "profit": 33402.65,
+      "marginPct": 24.09
+    },
+    {
+      "state": "Pennsylvania",
+      "region": "East",
+      "sales": 116511.91,
+      "profit": -15559.96,
+      "marginPct": -13.35
+    }
+  ],
+  "bottom5StatesProfit": [
+    {
+      "state": "Texas",
+      "region": "Central",
+      "sales": 170188.05,
+      "profit": -25729.36,
+      "marginPct": -15.12,
+      "avgDiscountPct": 37.02
+    },
+    {
+      "state": "Ohio",
+      "region": "East",
+      "sales": 77976.76,
+      "profit": -16959.32,
+      "marginPct": -21.75,
+      "avgDiscountPct": 32.5
+    },
+    {
+      "state": "Pennsylvania",
+      "region": "East",
+      "sales": 116511.91,
+      "profit": -15559.96,
+      "marginPct": -13.35,
+      "avgDiscountPct": 32.86
+    },
+    {
+      "state": "Illinois",
+      "region": "Central",
+      "sales": 80166.1,
+      "profit": -12607.89,
+      "marginPct": -15.73,
+      "avgDiscountPct": 39
+    },
+    {
+      "state": "North Carolina",
+      "region": "South",
+      "sales": 55603.16,
+      "profit": -7490.91,
+      "marginPct": -13.47,
+      "avgDiscountPct": 28.35
+    }
+  ],
+  "discountTiers": [
+    {
+      "tier": "0%",
+      "lineItems": 4798,
+      "sales": 1087908.47,
+      "profit": 320987.6,
+      "marginPct": 29.51,
+      "lossLines": 0,
+      "lossRatePct": 0,
+      "discountAmount": 0
+    },
+    {
+      "tier": "10%",
+      "lineItems": 94,
+      "sales": 54369.35,
+      "profit": 9029.18,
+      "marginPct": 16.61,
+      "lossLines": 4,
+      "lossRatePct": 4.26,
+      "discountAmount": 6041.04
+    },
+    {
+      "tier": "15%",
+      "lineItems": 52,
+      "sales": 27558.52,
+      "profit": 1418.99,
+      "marginPct": 5.15,
+      "lossLines": 17,
+      "lossRatePct": 32.69,
+      "discountAmount": 4863.27
+    },
+    {
+      "tier": "20%",
+      "lineItems": 3657,
+      "sales": 764594.37,
+      "profit": 90337.31,
+      "marginPct": 11.82,
+      "lossLines": 502,
+      "lossRatePct": 13.73,
+      "discountAmount": 191148.59
+    },
+    {
+      "tier": "30–32%",
+      "lineItems": 253,
+      "sales": 117438.74,
+      "profit": -12748.36,
+      "marginPct": -10.86,
+      "lossLines": 234,
+      "lossRatePct": 92.49,
+      "discountAmount": 50939.86
+    },
+    {
+      "tier": "40–45%",
+      "lineItems": 217,
+      "sales": 121902.76,
+      "profit": -25550.16,
+      "marginPct": -20.96,
+      "lossLines": 191,
+      "lossRatePct": 88.02,
+      "discountAmount": 82099.56
+    },
+    {
+      "tier": "50%",
+      "lineItems": 66,
+      "sales": 58918.54,
+      "profit": -20506.43,
+      "marginPct": -34.8,
+      "lossLines": 66,
+      "lossRatePct": 100,
+      "discountAmount": 58918.54
+    },
+    {
+      "tier": "60%",
+      "lineItems": 138,
+      "sales": 6644.7,
+      "profit": -5944.66,
+      "marginPct": -89.46,
+      "lossLines": 138,
+      "lossRatePct": 100,
+      "discountAmount": 9967.05
+    },
+    {
+      "tier": "70%",
+      "lineItems": 418,
+      "sales": 40620.28,
+      "profit": -40075.36,
+      "marginPct": -98.66,
+      "lossLines": 418,
+      "lossRatePct": 100,
+      "discountAmount": 94780.66
+    },
+    {
+      "tier": "80%",
+      "lineItems": 300,
+      "sales": 16963.76,
+      "profit": -30539.04,
+      "marginPct": -180.03,
+      "lossLines": 300,
+      "lossRatePct": 100,
+      "discountAmount": 67855.02
+    }
+  ],
+  "top10ProductsRevenue": [
+    {
+      "name": "Canon imageCLASS 2200 Advanced Copier",
+      "category": "Technology",
+      "subCategory": "Copiers",
+      "sales": 61599.82,
+      "profit": 25199.93,
+      "marginPct": 40.91,
+      "units": 20,
+      "avgDiscountPct": 12
+    },
+    {
+      "name": "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+      "category": "Office Supplies",
+      "subCategory": "Binders",
+      "sales": 27453.38,
+      "profit": 7753.04,
+      "marginPct": 28.24,
+      "units": 31,
+      "avgDiscountPct": 24
+    },
+    {
+      "name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+      "category": "Technology",
+      "subCategory": "Machines",
+      "sales": 22638.48,
+      "profit": -1811.08,
+      "marginPct": -8,
+      "units": 6,
+      "avgDiscountPct": 50
+    },
+    {
+      "name": "HON 5400 Series Task Chairs for Big and Tall",
+      "category": "Furniture",
+      "subCategory": "Chairs",
+      "sales": 21870.58,
+      "profit": 0,
+      "marginPct": 0,
+      "units": 39,
+      "avgDiscountPct": 20
+    },
+    {
+      "name": "GBC DocuBind TL300 Electric Binding System",
+      "category": "Office Supplies",
+      "subCategory": "Binders",
+      "sales": 19823.48,
+      "profit": 2233.51,
+      "marginPct": 11.27,
+      "units": 37,
+      "avgDiscountPct": 30
+    },
+    {
+      "name": "GBC Ibimaster 500 Manual ProClick Binding System",
+      "category": "Office Supplies",
+      "subCategory": "Binders",
+      "sales": 19024.5,
+      "profit": 760.98,
+      "marginPct": 4,
+      "units": 48,
+      "avgDiscountPct": 52.22
+    },
+    {
+      "name": "Hewlett Packard LaserJet 3310 Copier",
+      "category": "Technology",
+      "subCategory": "Copiers",
+      "sales": 18839.69,
+      "profit": 6983.88,
+      "marginPct": 37.07,
+      "units": 38,
+      "avgDiscountPct": 20
+    },
+    {
+      "name": "HP Designjet T520 Inkjet Large Format Printer - 24\" Color",
+      "category": "Technology",
+      "subCategory": "Machines",
+      "sales": 18374.9,
+      "profit": 4094.98,
+      "marginPct": 22.29,
+      "units": 12,
+      "avgDiscountPct": 16.67
+    },
+    {
+      "name": "GBC DocuBind P400 Electric Binding System",
+      "category": "Office Supplies",
+      "subCategory": "Binders",
+      "sales": 17965.07,
+      "profit": -1878.17,
+      "marginPct": -10.45,
+      "units": 27,
+      "avgDiscountPct": 45
+    },
+    {
+      "name": "High Speed Automatic Electric Letter Opener",
+      "category": "Office Supplies",
+      "subCategory": "Supplies",
+      "sales": 17030.31,
+      "profit": -262,
+      "marginPct": -1.54,
+      "units": 11,
+      "avgDiscountPct": 6.67
+    }
+  ],
+  "bottom5ProductsProfit": [
+    {
+      "name": "Cubify CubeX 3D Printer Double Head Print",
+      "category": "Technology",
+      "subCategory": "Machines",
+      "sales": 11099.96,
+      "profit": -8879.97,
+      "marginPct": -80,
+      "avgDiscountPct": 53.33
+    },
+    {
+      "name": "Lexmark MX611dhe Monochrome Laser Printer",
+      "category": "Technology",
+      "subCategory": "Machines",
+      "sales": 16829.9,
+      "profit": -4589.97,
+      "marginPct": -27.27,
+      "avgDiscountPct": 40
+    },
+    {
+      "name": "Cubify CubeX 3D Printer Triple Head Print",
+      "category": "Technology",
+      "subCategory": "Machines",
+      "sales": 7999.98,
+      "profit": -3839.99,
+      "marginPct": -48,
+      "avgDiscountPct": 50
+    },
+    {
+      "name": "Chromcraft Bull-Nose Wood Oval Conference Tables & Bases",
+      "category": "Furniture",
+      "subCategory": "Tables",
+      "sales": 9917.64,
+      "profit": -2876.12,
+      "marginPct": -29,
+      "avgDiscountPct": 28
+    },
+    {
+      "name": "Bush Advantage Collection Racetrack Conference Table",
+      "category": "Furniture",
+      "subCategory": "Tables",
+      "sales": 9544.73,
+      "profit": -1934.4,
+      "marginPct": -20.27,
+      "avgDiscountPct": 35
+    }
+  ],
+  "rfmSegments": [
+    {
+      "RFM Segment": "Regular",
+      "Customers": 296,
+      "Customer Share %": 37.33,
+      "Sales": 529711.21,
+      "Sales Share %": 23.06,
+      "Profit": 45483.27,
+      "Avg Recency (Days)": 95.55,
+      "Avg Orders": 5
+    },
+    {
+      "RFM Segment": "Champions",
+      "Customers": 85,
+      "Customer Share %": 10.72,
+      "Sales": 455364.09,
+      "Sales Share %": 19.82,
+      "Profit": 60341.52,
+      "Avg Recency (Days)": 26.26,
+      "Avg Orders": 9.88
+    },
+    {
+      "RFM Segment": "At-Risk High-Value",
+      "Customers": 96,
+      "Customer Share %": 12.11,
+      "Sales": 429291.04,
+      "Sales Share %": 18.69,
+      "Profit": 72598.01,
+      "Avg Recency (Days)": 221.65,
+      "Avg Orders": 7.89
+    },
+    {
+      "RFM Segment": "High-Potential Recent",
+      "Customers": 107,
+      "Customer Share %": 13.49,
+      "Sales": 410654.85,
+      "Sales Share %": 17.88,
+      "Profit": 55375.7,
+      "Avg Recency (Days)": 27.13,
+      "Avg Orders": 5.93
+    },
+    {
+      "RFM Segment": "Loyal",
+      "Customers": 97,
+      "Customer Share %": 12.23,
+      "Sales": 279405.87,
+      "Sales Share %": 12.16,
+      "Profit": 29972.32,
+      "Avg Recency (Days)": 53.85,
+      "Avg Orders": 9
+    },
+    {
+      "RFM Segment": "Dormant / Lost",
+      "Customers": 112,
+      "Customer Share %": 14.12,
+      "Sales": 192492.5,
+      "Sales Share %": 8.38,
+      "Profit": 22638.44,
+      "Avg Recency (Days)": 511.49,
+      "Avg Orders": 3.79
+    }
+  ],
+  "whatIfScenarios": [
+    {
+      "Scenario": "Cap discounts at 20% (static upper bound)",
+      "Affected Lines": 1392,
+      "Affected Share %": 13.93,
+      "Projected Sales": 2516070.29,
+      "Sales Uplift $": 219150.8,
+      "Projected Profit": 505559.88,
+      "Profit Uplift $": 219150.8,
+      "Profit Uplift %": 76.52,
+      "Projected Margin %": 20.09
+    },
+    {
+      "Scenario": "Cap discounts at 25% (static upper bound)",
+      "Affected Lines": 1392,
+      "Affected Share %": 13.93,
+      "Projected Sales": 2479717.81,
+      "Sales Uplift $": 182798.32,
+      "Projected Profit": 469207.41,
+      "Profit Uplift $": 182798.32,
+      "Profit Uplift %": 63.82,
+      "Projected Margin %": 18.92
+    },
+    {
+      "Scenario": "Cap discounts at 30% (static upper bound)",
+      "Affected Lines": 1166,
+      "Affected Share %": 11.67,
+      "Projected Sales": 2443365.34,
+      "Sales Uplift $": 146445.85,
+      "Projected Profit": 432854.93,
+      "Profit Uplift $": 146445.85,
+      "Profit Uplift %": 51.13,
+      "Projected Margin %": 17.72
+    }
+  ]
+}

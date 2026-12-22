@@ -1,0 +1,10 @@
+Step,Metric,Count,Notes
+1. Raw Ingestion (Windows-1252),Total raw rows read,9994,Decoded with latin1 + explicit CP1252 C1 punctuation mapping
+2. Encoding & Text Cleanup,NBSP (U+00A0) replaced with space,427,316 Product Name rows cleaned
+2. Encoding & Text Cleanup,Windows-1252 curly quotes fixed,86,"0x93/0x94 smart quotes converted to ASCII """
+3. Postal Code Standardization,4-digit zips zero-padded to 5 digits,438,Restored missing leading zeros (Northeast states)
+4. Date Standardization,Date fields converted to ISO YYYY-MM-DD,19988,"Order Date & Ship Date validated (0 invalid, 0 Ship < Order)"
+5. Deduplication,Exact duplicate rows removed,1,"Row ID 3407 duplicate of 3406 (US-2014-150119, $281.37)"
+5. Deduplication,Split Order+Product lines retained,7,Verified distinct quantities at identical unit price
+6. Master-Data Governance Flag,Product IDs with >1 Product Name,32,"16 names map to >1 ID; flagged, not altered"
+7. Final Output,Clean validated rows exported,9993,11 engineered KPI/time/margin columns added

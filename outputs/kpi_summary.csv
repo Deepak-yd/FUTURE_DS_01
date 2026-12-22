@@ -1,0 +1,25 @@
+KPI,Value,Unit
+Total Revenue,2296919.49,USD
+Total Profit,286409.08,USD
+Overall Profit Margin,12.47,%
+Total Orders,5009,Orders
+Total Line Items (Cleaned),9993,Rows
+Total Units Sold,37871,Units
+Unique Customers,793,Customers
+Unique Product Names,1850,Products
+Unique Product IDs,1862,SKUs
+States / Jurisdictions Covered,49,States (+DC)
+City-State Markets,604,Markets
+Average Order Value (AOV),458.56,USD
+Revenue per Customer,2896.49,USD
+Total Gross Discount Given,566613.59,USD
+Average Line-Item Discount,15.62,%
+Weighted Discount Rate,19.79,%
+Loss-Making Order Lines,1870,Rows
+Loss-Making Line Share,18.71,%
+Total Losses on Negative Lines,-156119.23,USD
+Average Ship Lead Time,3.96,Days
+Top 20% Products Share of Revenue,76.84,%
+Top 20% Customers Share of Revenue,48.14,%
+CAGR (2014–2017 Revenue),14.85,%
+CAGR (2014–2017 Profit),23.54,%

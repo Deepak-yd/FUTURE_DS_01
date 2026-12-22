@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>US Superstore Sales Analytics — Executive Dashboard | FUTURE_DS_01</title>
+  <meta name="description" content="Client-ready interactive business sales analytics dashboard analyzing US Superstore performance (2014–2017): revenue trends, discount profit cliff, top products, regional matrix, RFM segments, and live what-if simulator." />
+  <link rel="stylesheet" href="assets/dashboard.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18" />
+              <path d="M7 15l4-4 3 3 5-6" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="brand-title">US Superstore Sales Analytics</h1>
+            <p class="brand-sub" id="brand-subtitle">Jan 2014 – Dec 2017 · Executive BI Dashboard · FUTURE_DS_01</p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <a class="icon-btn" href="docs/ANALYSIS_REPORT.md" target="_blank" rel="noopener" title="Open Executive Report">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+            </svg>
+            <span class="btn-label">Report</span>
+          </a>
+          <a class="icon-btn" href="https://github.com/Deepak-yd/FUTURE_DS_01" target="_blank" rel="noopener" title="View GitHub Repository">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z" />
+            </svg>
+            <span class="btn-label">GitHub</span>
+          </a>
+          <button type="button" class="icon-btn" id="btn-print" title="Print or Save PDF Snapshot">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9" />
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            <span class="btn-label">PDF</span>
+          </button>
+          <button type="button" class="icon-btn" id="btn-theme" aria-label="Toggle dark mode" title="Toggle light/dark theme">
+            <svg id="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg id="theme-icon-sun" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="tab-bar" role="tablist" aria-label="Dashboard sections">
+        <div class="tab-bar-inner">
+          <button type="button" role="tab" class="tab-btn active" aria-selected="true" data-tab="overview">Overview</button>
+          <button type="button" role="tab" class="tab-btn" aria-selected="false" data-tab="pricing">Pricing &amp; What-If</button>
+          <button type="button" role="tab" class="tab-btn" aria-selected="false" data-tab="products">Products &amp; Regions</button>
+          <button type="button" role="tab" class="tab-btn" aria-selected="false" data-tab="customers">Customers &amp; RFM</button>
+          <button type="button" role="tab" class="tab-btn" aria-selected="false" data-tab="insights">Insights &amp; Audit</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Persistent Global Filter Bar -->
+    <section class="filter-bar" aria-label="Global data filters">
+      <div class="filter-inner">
+        <div class="filter-controls">
+          <label class="filter-field">
+            <span>Year</span>
+            <select id="filter-year" aria-label="Filter by Year">
+              <option value="ALL">All Years (2014–2017)</option>
+              <option value="2014">2014</option>
+              <option value="2015">2015</option>
+              <option value="2016">2016</option>
+              <option value="2017">2017</option>
+            </select>
+          </label>
+          <label class="filter-field">
+            <span>Region</span>
+            <select id="filter-region" aria-label="Filter by Region">
+              <option value="ALL">All Regions</option>
+            </select>
+          </label>
+          <label class="filter-field">
+            <span>Category</span>
+            <select id="filter-category" aria-label="Filter by Category">
+              <option value="ALL">All Categories</option>
+            </select>
+          </label>
+          <label class="filter-field">
+            <span>Segment</span>
+            <select id="filter-segment" aria-label="Filter by Segment">
+              <option value="ALL">All Segments</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="filter-meta">
+          <span class="scope-pill" id="scope-pill">9,993 lines · 5,009 orders</span>
+          <button type="button" class="ghost-btn" id="btn-reset">Reset</button>
+          <button type="button" class="primary-btn" id="btn-export-csv">Export Filtered CSV</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main">
+      <div id="load-error" class="card hidden" style="border-color: var(--red); color: var(--red);">
+        <strong>Unable to load dataset bundle (<code>data/dashboard_data.js</code>).</strong>
+        Run <code>npm run analyze</code> to regenerate it and reload this page.
+      </div>
+
+      <!-- TAB 1: OVERVIEW -->
+      <section class="tab-panel active" id="panel-overview" role="tabpanel">
+        <div class="insight-banner" id="dynamic-banner"></div>
+
+        <div class="kpi-grid" id="kpi-grid"></div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Monthly Revenue &amp; Profit Trend</h2>
+              <p class="card-sub">Hover any month for revenue, profit, margin, orders, and average discount. Line shows 3-month moving average.</p>
+            </div>
+            <div class="legend-inline">
+              <span><i class="dot" style="background: var(--blue)"></i>Sales</span>
+              <span><i class="line-swatch" style="background: var(--ink)"></i>3-Mo Avg</span>
+              <span><i class="dot" style="background: var(--teal)"></i>Profit</span>
+              <span><i class="dot" style="background: var(--red)"></i>Loss</span>
+            </div>
+          </div>
+          <div class="chart-wrap" id="chart-monthly"></div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Category Mix &amp; Margin</h2>
+                <p class="card-sub">Share of revenue vs. share of profit contribution</p>
+              </div>
+            </div>
+            <div class="chart-wrap" id="chart-category"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Regional Scorecard</h2>
+                <p class="card-sub">Revenue, profit, margin %, and average discount by region</p>
+              </div>
+            </div>
+            <div class="chart-wrap" id="chart-region"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Sub-Category Profitability (All 17 Sub-Categories)</h2>
+              <p class="card-sub">Sorted by net profit. Negative bars expose immediate margin drains.</p>
+            </div>
+          </div>
+          <div class="chart-wrap" id="chart-subcategory"></div>
+        </div>
+      </section>
+
+      <!-- TAB 2: PRICING & WHAT-IF -->
+      <section class="tab-panel" id="panel-pricing" role="tabpanel">
+        <div class="card simulator-card">
+          <div class="card-head">
+            <div>
+              <h2>Interactive Discount Cap Simulator</h2>
+              <p class="card-sub">Adjust pricing guardrails and assumed buyer retention on capped lines to quantify profit impact under current filters.</p>
+            </div>
+            <div class="preset-group">
+              <button type="button" class="chip-btn" data-cap="80" data-ret="100" data-furn="0">Actual (No Cap)</button>
+              <button type="button" class="chip-btn" data-cap="30" data-ret="50" data-furn="0">Cap 30%</button>
+              <button type="button" class="chip-btn active" data-cap="20" data-ret="50" data-furn="1">Cap 20% + Furn 15%</button>
+              <button type="button" class="chip-btn" data-cap="15" data-ret="50" data-furn="0">Cap 15%</button>
+              <button type="button" class="chip-btn" data-cap="0" data-ret="50" data-furn="0">0% Full Price</button>
+            </div>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-controls">
+              <div class="slider-group">
+                <div class="slider-label">
+                  <label for="sim-cap">Maximum Allowed Discount</label>
+                  <strong id="sim-cap-val">20%</strong>
+                </div>
+                <input type="range" id="sim-cap" min="0" max="80" step="5" value="20" />
+                <div class="slider-scale"><span>0% (Full Price)</span><span>20%</span><span>40%</span><span>60%</span><span>80%</span></div>
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-label">
+                  <label for="sim-retention">Volume Retained on Capped Lines</label>
+                  <strong id="sim-ret-val">50%</strong>
+                </div>
+                <input type="range" id="sim-retention" min="0" max="100" step="5" value="50" />
+                <div class="slider-scale"><span>0% (Walk Away)</span><span>50% (Balanced)</span><span>100% (Static Max)</span></div>
+              </div>
+
+              <label class="checkbox-row">
+                <input type="checkbox" id="sim-furn-cap" checked />
+                <span>Apply stricter <strong>15% cap</strong> to Furniture (turns negative above ~15–20%)</span>
+              </label>
+
+              <p class="sim-note">
+                <strong>Model Note:</strong> Unretained capped lines drop to $0 sales and $0 profit (eliminating losses even at 0% retention). Real-world price elasticity varies by SKU; validate with a 60-day pilot before national rollout.
+              </p>
+            </div>
+
+            <div class="sim-results" id="sim-results"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>The Discount Profit Cliff</h2>
+              <p class="card-sub">Average profit margin % by exact discount tier. Red shading marks the &gt;20% margin destruction zone.</p>
+            </div>
+          </div>
+          <div class="chart-wrap" id="chart-discount-cliff"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Region × Category Profitability Matrix</h2>
+              <p class="card-sub">Profit $, margin %, loss rate, and average discount across every regional category cell.</p>
+            </div>
+          </div>
+          <div id="matrix-reg-cat"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: PRODUCTS & REGIONS -->
+      <section class="tab-panel" id="panel-products" role="tabpanel">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Top 10 Products by Revenue vs. Actual Profit</h2>
+              <p class="card-sub">Identifies high-revenue SKUs that break even or lose money due to heavy discounting or thin list margin.</p>
+            </div>
+          </div>
+          <div class="chart-wrap" id="chart-top-products"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Product Performance Explorer</h2>
+              <p class="card-sub">Grouped by Product Name (avoids merging 32 colliding Product IDs).</p>
+            </div>
+            <div class="toolbar">
+              <div class="seg-group" id="prod-mode-group">
+                <button type="button" class="chip-btn active" data-mode="topRev">Top Revenue</button>
+                <button type="button" class="chip-btn" data-mode="topProfit">Top Profit</button>
+                <button type="button" class="chip-btn" data-mode="worstProfit">Worst Profit</button>
+              </div>
+              <input type="search" id="prod-search" class="search-input" placeholder="Search products or sub-category…" aria-label="Search products" />
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="table-products">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Product Name</th>
+                  <th>Category</th>
+                  <th>Sub-Category</th>
+                  <th class="num">Sales</th>
+                  <th class="num">Profit</th>
+                  <th class="num">Margin %</th>
+                  <th class="num">Units</th>
+                  <th class="num">Avg Disc</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>State Discount vs. Margin Relationship</h2>
+                <p class="card-sub">Every dot is a US state (size = revenue). Hover to inspect exact metrics.</p>
+              </div>
+            </div>
+            <div class="chart-wrap" id="chart-state-scatter"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>State Scorecard</h2>
+                <p class="card-sub">Click headers to sort or filter to unprofitable states.</p>
+              </div>
+              <div class="seg-group" id="state-mode-group">
+                <button type="button" class="chip-btn active" data-smode="all">All</button>
+                <button type="button" class="chip-btn" data-smode="loss">Loss-Making Only</button>
+              </div>
+            </div>
+            <div class="table-wrap table-scroll">
+              <table class="data-table" id="table-states">
+                <thead>
+                  <tr>
+                    <th data-sort="name">State</th>
+                    <th data-sort="region">Region</th>
+                    <th class="num" data-sort="sales">Sales</th>
+                    <th class="num" data-sort="profit">Profit</th>
+                    <th class="num" data-sort="marginPct">Margin %</th>
+                    <th class="num" data-sort="avgDisc">Avg Disc</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: CUSTOMERS & RFM -->
+      <section class="tab-panel" id="panel-customers" role="tabpanel">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Customer Segment Performance</h2>
+                <p class="card-sub">Revenue, profit, margin %, and average order value</p>
+              </div>
+            </div>
+            <div class="chart-wrap" id="chart-segment"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Shipping Mode Performance</h2>
+                <p class="card-sub">Revenue, profit, margin %, and average ship lead time</p>
+              </div>
+            </div>
+            <div class="chart-wrap" id="chart-shipmode"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>RFM Customer Cohorts</h2>
+              <p class="card-sub">Dataset-wide RFM tiers (snapshot: 2017-12-31). Click a cohort card to filter the customer table below.</p>
+            </div>
+            <button type="button" class="ghost-btn" id="btn-rfm-clear">Show All Cohorts</button>
+          </div>
+          <div class="rfm-grid" id="rfm-grid"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Top Customers by Revenue &amp; Profitability</h2>
+              <p class="card-sub" id="cust-table-sub">Showing top 25 accounts matching current filters.</p>
+            </div>
+            <input type="search" id="cust-search" class="search-input" placeholder="Search customer name or ID…" aria-label="Search customers" />
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="table-customers">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Customer</th>
+                  <th>Segment</th>
+                  <th>RFM Tier</th>
+                  <th class="num">Orders</th>
+                  <th class="num">Sales</th>
+                  <th class="num">Profit</th>
+                  <th class="num">Margin %</th>
+                  <th>Last Order</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: INSIGHTS & CLEANING AUDIT -->
+      <section class="tab-panel" id="panel-insights" role="tabpanel">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Executive Business Recommendations &amp; 90-Day Roadmap</h2>
+              <p class="card-sub">Prioritized commercial actions derived from the full 2014–2017 US Superstore dataset (see <code>docs/ANALYSIS_REPORT.md</code> for full detail).</p>
+            </div>
+          </div>
+          <div class="roadmap-grid">
+            <article class="roadmap-card p0">
+              <div class="roadmap-head"><span class="badge p0">P0 · Days 1–30</span><span class="roadmap-scope">All Regions (start TX, OH, PA, IL, NC)</span></div>
+              <h3>Enforce Hard Discount Guardrails</h3>
+              <p>Cap checkout/CRM discounts at <strong>≤15% on Furniture</strong> and <strong>≤20% on Tech &amp; Office Supplies</strong>. Require VP sign-off for any exception &gt;20%. Cuts loss-making &gt;20% orders from 13.9% toward &lt;2%.</p>
+              <div class="roadmap-metric">Target: Recover ≥$100K run-rate profit drag</div>
+            </article>
+            <article class="roadmap-card p0">
+              <div class="roadmap-head"><span class="badge p0">P0 · Days 1–45</span><span class="roadmap-scope">Tables, Bookcases, Supplies, CubeX, Lexmark</span></div>
+              <h3>Reprice or Delist Chronic Loss SKUs</h3>
+              <p>Audit supplier COGS and freight on Supplies (unprofitable even at 7.7% avg discount). Move heavy conference tables to bundle-only or drop-ship pricing to erase -$22.4K sub-category losses.</p>
+              <div class="roadmap-metric">Target: Furniture margin 2.5% → 8%+</div>
+            </article>
+            <article class="roadmap-card p1">
+              <div class="roadmap-head"><span class="badge p1">P1 · Pre-Q3 / Q4</span><span class="roadmap-scope">Seasonal Campaigns (Sep–Dec)</span></div>
+              <h3>Fix Q4 Promotional Discipline</h3>
+              <p>Q4 2017 revenue rose +18.6% YoY yet profit fell -28.0% due to discounting. Replace blanket % off promos with tiered bundles (Copier + Paper, Chair + Lamp) and free Standard shipping thresholds.</p>
+              <div class="roadmap-metric">Target: Maintain Q4 margin ≥14%</div>
+            </article>
+            <article class="roadmap-card p1">
+              <div class="roadmap-head"><span class="badge p1">P1 · Days 15–90</span><span class="roadmap-scope">96 At-Risk High-Value Accounts</span></div>
+              <h3>Launch Account Win-Back &amp; Margin Comp</h3>
+              <p>Re-engage dormant top-profit buyers (e.g., Tamara Chand, $8,981 profit, 47.1% margin) and the 96 At-Risk High-Value cohort ($72.6K profit, 25.3% of total). Align sales comp with gross profit, not revenue.</p>
+              <div class="roadmap-metric">Target: Reactivate 20%–30% in 90 days</div>
+            </article>
+            <article class="roadmap-card p2">
+              <div class="roadmap-head"><span class="badge p2">P2 · Days 30–90</span><span class="roadmap-scope">Copiers, Paper, Labels &amp; Home Office</span></div>
+              <h3>Scale Zero-Loss Staples &amp; Home Office</h3>
+              <p>Bundle zero-loss categories (Copiers, Paper, Envelopes, Art, Labels) into Phones/Tech deals. Expand acquisition in Home Office — highest margin (14.05%) and AOV ($472).</p>
+              <div class="roadmap-metric">Target: +150–250 bps net margin lift</div>
+            </article>
+            <article class="roadmap-card p2">
+              <div class="roadmap-head"><span class="badge p2">P2 · Days 30–60</span><span class="roadmap-scope">ERP &amp; Data Governance</span></div>
+              <h3>Remediate 32 Colliding Product IDs</h3>
+              <p>Assign immutable unique SKUs to all 32 Product IDs currently mapped to two distinct product names, enforce UTF-8 exports, and store US postal codes as 5-digit text fields.</p>
+              <div class="roadmap-metric">Target: 0 SKU-to-Name collisions</div>
+            </article>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Data Cleaning &amp; Quality Audit Log</h2>
+              <p class="card-sub">Verified by automated test suite (<code>npm run verify</code> — 42/42 checks passing).</p>
+            </div>
+            <div class="legend-inline">
+              <a class="chip-btn link-chip" href="data/cleaned/superstore_sales_cleaned.csv" download>Download Cleaned CSV</a>
+              <a class="chip-btn link-chip" href="outputs/product_id_collisions_audit.csv" download>Collisions CSV</a>
+            </div>
+          </div>
+          <div class="audit-kpis" id="audit-kpis"></div>
+          <div class="table-wrap">
+            <table class="data-table" id="table-cleaning">
+              <thead>
+                <tr>
+                  <th>Pipeline Step</th>
+                  <th>Metric</th>
+                  <th class="num">Count</th>
+                  <th>Details / Rationale</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Master-Data Governance Flag: Colliding Product IDs (32 SKUs)</h2>
+              <p class="card-sub">Identified and preserved (not silently merged) so downstream product reporting stays truthful.</p>
+            </div>
+            <input type="search" id="coll-search" class="search-input" placeholder="Search Product ID or name…" aria-label="Search collisions" />
+          </div>
+          <div class="table-wrap table-scroll">
+            <table class="data-table" id="table-collisions">
+              <thead>
+                <tr>
+                  <th>Product ID</th>
+                  <th class="num">Names</th>
+                  <th>Mapped Product Names (with row counts)</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>US Superstore Dataset (Jan 2014 – Dec 2017) · 9,993 cleaned order lines · Zero-dependency interactive dashboard</span>
+        <span>
+          <a href="docs/ANALYSIS_REPORT.md">Executive Report</a> ·
+          <a href="README.md">README</a> ·
+          <a href="https://github.com/Deepak-yd/FUTURE_DS_01" target="_blank" rel="noopener">GitHub Repo</a>
+        </span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="chart-tooltip" class="tooltip hidden" role="status" aria-live="polite"></div>
+
+  <script src="data/dashboard_data.js"></script>
+  <script src="assets/dashboard.js"></script>
+</body>
+</html>

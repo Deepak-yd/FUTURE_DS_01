@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 430" width="1040" height="430" role="img" aria-label="Annual Growth (2014–2017) &amp; Quarterly Seasonality">
+<style>
+  text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 18px; font-weight: 700; fill: #0F172A; }
+  .subtitle { font-size: 12.5px; font-weight: 400; fill: #64748B; }
+  .axis-label { font-size: 11px; fill: #475569; }
+  .tick { font-size: 10.5px; fill: #64748B; }
+  .value-label { font-size: 10.5px; font-weight: 600; fill: #0F172A; }
+  .panel-title { font-size: 12.5px; font-weight: 700; fill: #334155; }
+  .legend { font-size: 11px; fill: #475569; }
+  .footer { font-size: 10px; fill: #94A3B8; }
+</style>
+<rect x="0" y="0" width="1040" height="430" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="0" y="0" width="1040" height="4" rx="2" fill="#2563EB"/>
+<text x="28" y="34" class="title">Annual Growth (2014–2017) &amp; Quarterly Seasonality</text>
+<text x="28" y="54" class="subtitle">Revenue YoY: -2.8% (2015), +29.5% (2016), +20.4% (2017) — Q4 leads every year</text>
+<line x1="28" y1="68" x2="1012" y2="68" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="416" class="footer">Source: US Sample Superstore Dataset (Jan 2014 – Dec 2017, n = 9,993 cleaned order lines after removing 1 exact duplicate).</text>
+<text x="70" y="94" class="panel-title">Annual Revenue &amp; Profit (YoY %)</text>
+<line x1="70" y1="348.0" x2="460" y2="348.0" stroke="#E2E8F0" stroke-dasharray=""/>
+<text x="62" y="352.0" text-anchor="end" class="tick">$0</text>
+<line x1="70" y1="288.0" x2="460" y2="288.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="62" y="292.0" text-anchor="end" class="tick">$200.0K</text>
+<line x1="70" y1="228.0" x2="460" y2="228.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="62" y="232.0" text-anchor="end" class="tick">$400.0K</text>
+<line x1="70" y1="168.0" x2="460" y2="168.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="62" y="172.0" text-anchor="end" class="tick">$600.0K</text>
+<line x1="70" y1="108.0" x2="460" y2="108.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="62" y="112.0" text-anchor="end" class="tick">$800.0K</text>
+<rect x="90.8" y="202.8" width="26" height="145.2" rx="3" fill="#2563EB"/>
+<rect x="120.8" y="333.1" width="26" height="14.9" rx="3" fill="#0D9488"/>
+<text x="103.8" y="196.8" text-anchor="middle" class="tick" font-weight="600" fill="#2563EB">$484.0K</text>
+<text x="133.8" y="327.1" text-anchor="middle" class="tick" font-weight="600" fill="#0D9488">$49.6K</text>
+<text x="118.8" y="366" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">2014</text>
+<text x="118.8" y="381" text-anchor="middle" class="tick" font-weight="600" fill="#64748B">Baseline</text>
+<rect x="188.3" y="206.8" width="26" height="141.2" rx="3" fill="#2563EB"/>
+<rect x="218.3" y="329.5" width="26" height="18.5" rx="3" fill="#0D9488"/>
+<text x="201.3" y="200.8" text-anchor="middle" class="tick" font-weight="600" fill="#2563EB">$470.5K</text>
+<text x="231.3" y="323.5" text-anchor="middle" class="tick" font-weight="600" fill="#0D9488">$61.6K</text>
+<text x="216.3" y="366" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">2015</text>
+<text x="216.3" y="381" text-anchor="middle" class="tick" font-weight="600" fill="#DC2626">YoY -2.8%</text>
+<rect x="285.8" y="165.2" width="26" height="182.8" rx="3" fill="#2563EB"/>
+<rect x="315.8" y="323.5" width="26" height="24.5" rx="3" fill="#0D9488"/>
+<text x="298.8" y="159.2" text-anchor="middle" class="tick" font-weight="600" fill="#2563EB">$609.2K</text>
+<text x="328.8" y="317.5" text-anchor="middle" class="tick" font-weight="600" fill="#0D9488">$81.8K</text>
+<text x="313.8" y="366" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">2016</text>
+<text x="313.8" y="381" text-anchor="middle" class="tick" font-weight="600" fill="#059669">YoY +29.5%</text>
+<rect x="383.3" y="128.0" width="26" height="220.0" rx="3" fill="#2563EB"/>
+<rect x="413.3" y="320.0" width="26" height="28.0" rx="3" fill="#0D9488"/>
+<text x="396.3" y="122.0" text-anchor="middle" class="tick" font-weight="600" fill="#2563EB">$733.2K</text>
+<text x="426.3" y="314.0" text-anchor="middle" class="tick" font-weight="600" fill="#0D9488">$93.4K</text>
+<text x="411.3" y="366" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">2017</text>
+<text x="411.3" y="381" text-anchor="middle" class="tick" font-weight="600" fill="#059669">YoY +20.4%</text>
+<text x="550" y="94" class="panel-title">Quarterly Revenue Seasonality by Year</text>
+<line x1="550" y1="348.0" x2="1000" y2="348.0" stroke="#E2E8F0" stroke-dasharray=""/>
+<text x="542" y="352.0" text-anchor="end" class="tick">$0</text>
+<line x1="550" y1="288.0" x2="1000" y2="288.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="542" y="292.0" text-anchor="end" class="tick">$75.0K</text>
+<line x1="550" y1="228.0" x2="1000" y2="228.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="542" y="232.0" text-anchor="end" class="tick">$150.0K</text>
+<line x1="550" y1="168.0" x2="1000" y2="168.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="542" y="172.0" text-anchor="end" class="tick">$225.0K</text>
+<line x1="550" y1="108.0" x2="1000" y2="108.0" stroke="#E2E8F0" stroke-dasharray="3,3"/>
+<text x="542" y="112.0" text-anchor="end" class="tick">$300.0K</text>
+<text x="592.0" y="366" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">Q1</text>
+<text x="714.0" y="366" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">Q2</text>
+<text x="836.0" y="366" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">Q3</text>
+<text x="958.0" y="366" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">Q4</text>
+<polyline fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round" points="592.0,288.4 714.0,279.0 836.0,233.1 958.0,204.3"/>
+<circle cx="592.0" cy="288.4" r="3.2" fill="#94A3B8"/>
+<circle cx="714.0" cy="279.0" r="3.2" fill="#94A3B8"/>
+<circle cx="836.0" cy="233.1" r="3.2" fill="#94A3B8"/>
+<circle cx="958.0" cy="204.3" r="3.2" fill="#94A3B8"/>
+<line x1="740" y1="90" x2="756" y2="90" stroke="#94A3B8" stroke-width="2"/>
+<text x="760" y="94" class="legend">2014</text>
+<polyline fill="none" stroke="#60A5FA" stroke-width="2" stroke-linejoin="round" points="592.0,292.9 714.0,276.7 836.0,243.8 958.0,202.2"/>
+<circle cx="592.0" cy="292.9" r="3.2" fill="#60A5FA"/>
+<circle cx="714.0" cy="276.7" r="3.2" fill="#60A5FA"/>
+<circle cx="836.0" cy="243.8" r="3.2" fill="#60A5FA"/>
+<circle cx="958.0" cy="202.2" r="3.2" fill="#60A5FA"/>
+<line x1="806" y1="90" x2="822" y2="90" stroke="#60A5FA" stroke-width="2"/>
+<text x="826" y="94" class="legend">2015</text>
+<polyline fill="none" stroke="#0D9488" stroke-width="2" stroke-linejoin="round" points="592.0,273.4 714.0,239.1 836.0,233.0 958.0,159.1"/>
+<circle cx="592.0" cy="273.4" r="3.2" fill="#0D9488"/>
+<circle cx="714.0" cy="239.1" r="3.2" fill="#0D9488"/>
+<circle cx="836.0" cy="233.0" r="3.2" fill="#0D9488"/>
+<circle cx="958.0" cy="159.1" r="3.2" fill="#0D9488"/>
+<line x1="872" y1="90" x2="888" y2="90" stroke="#0D9488" stroke-width="2"/>
+<text x="892" y="94" class="legend">2016</text>
+<polyline fill="none" stroke="#2563EB" stroke-width="3" stroke-linejoin="round" points="592.0,249.5 714.0,241.0 836.0,191.0 958.0,124.0"/>
+<circle cx="592.0" cy="249.5" r="4.5" fill="#2563EB"/>
+<circle cx="714.0" cy="241.0" r="4.5" fill="#2563EB"/>
+<circle cx="836.0" cy="191.0" r="4.5" fill="#2563EB"/>
+<circle cx="958.0" cy="124.0" r="4.5" fill="#2563EB"/>
+<text x="952.0" y="114.0" text-anchor="end" class="value-label" fill="#2563EB">2017 Q4: $280.1K</text>
+<line x1="938" y1="90" x2="954" y2="90" stroke="#2563EB" stroke-width="3"/>
+<text x="958" y="94" class="legend">2017</text>
+</svg>

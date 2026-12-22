@@ -1,0 +1,23 @@
+{
+  "name": "future-ds-01-superstore-sales-analytics",
+  "version": "1.0.0",
+  "description": "FUTURE_DS_01 — End-to-end business sales analytics on the US Superstore dataset (9,994 raw order lines): reproducible ETL cleaning, KPI/trend/product/category/region/discount/RFM analysis, SVG charts, and executive report.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "analyze": "node scripts/clean_and_analyze.mjs",
+    "verify": "node scripts/verify_outputs.mjs",
+    "all": "node scripts/clean_and_analyze.mjs && node scripts/verify_outputs.mjs"
+  },
+  "keywords": [
+    "sales-analytics",
+    "data-cleaning",
+    "superstore",
+    "business-intelligence",
+    "etl",
+    "kpi-analysis"
+  ]
+}
