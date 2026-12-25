@@ -66,22 +66,22 @@
 <text x="587.5" y="393" text-anchor="middle" class="tick" font-weight="600" fill="#DC2626">-$25.6K</text>
 <text x="587.5" y="407" text-anchor="middle" class="tick">n=217</text>
 <rect x="653.5" y="176.7" width="54.0" height="58.0" rx="3" fill="#DC2626"/>
-<text x="680.5" y="247.7" text-anchor="middle" class="value-label" fill="#DC2626">-34.8%</text>
+<text x="680.5" y="226.7" text-anchor="middle" class="value-label" fill="#FFFFFF">-34.8%</text>
 <text x="680.5" y="378" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">50%</text>
 <text x="680.5" y="393" text-anchor="middle" class="tick" font-weight="600" fill="#DC2626">-$20.5K</text>
 <text x="680.5" y="407" text-anchor="middle" class="tick">n=66</text>
 <rect x="746.5" y="176.7" width="54.0" height="149.1" rx="3" fill="#DC2626"/>
-<text x="773.5" y="338.8" text-anchor="middle" class="value-label" fill="#DC2626">-89.5%</text>
+<text x="773.5" y="317.8" text-anchor="middle" class="value-label" fill="#FFFFFF">-89.5%</text>
 <text x="773.5" y="378" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">60%</text>
 <text x="773.5" y="393" text-anchor="middle" class="tick" font-weight="600" fill="#DC2626">-$5.9K</text>
 <text x="773.5" y="407" text-anchor="middle" class="tick">n=138</text>
 <rect x="839.5" y="176.7" width="54.0" height="164.4" rx="3" fill="#DC2626"/>
-<text x="866.5" y="354.1" text-anchor="middle" class="value-label" fill="#DC2626">-98.7%</text>
+<text x="866.5" y="333.1" text-anchor="middle" class="value-label" fill="#FFFFFF">-98.7%</text>
 <text x="866.5" y="378" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">70%</text>
 <text x="866.5" y="393" text-anchor="middle" class="tick" font-weight="600" fill="#DC2626">-$40.1K</text>
 <text x="866.5" y="407" text-anchor="middle" class="tick">n=418</text>
 <rect x="932.5" y="176.7" width="54.0" height="183.3" rx="3" fill="#DC2626"/>
-<text x="959.5" y="373.0" text-anchor="middle" class="value-label" fill="#DC2626">-180.0%</text>
+<text x="959.5" y="352.0" text-anchor="middle" class="value-label" fill="#FFFFFF">-180.0%</text>
 <text x="959.5" y="378" text-anchor="middle" class="axis-label" font-weight="700" fill="#0F172A">80%</text>
 <text x="959.5" y="393" text-anchor="middle" class="tick" font-weight="600" fill="#DC2626">-$30.5K</text>
 <text x="959.5" y="407" text-anchor="middle" class="tick">n=300</text>

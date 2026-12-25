@@ -1114,6 +1114,11 @@
   });
 
   // Initial render
+  const urlTab = new URLSearchParams(window.location?.search || '').get('tab');
+  if (urlTab) {
+    const tBtn = document.querySelector(`.tab-btn[data-tab="${urlTab}"]`);
+    if (tBtn) tBtn.click();
+  }
   renderAudit();
   updateAll();
 })();

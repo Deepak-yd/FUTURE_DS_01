@@ -935,9 +935,11 @@ function buildDiscountCliffSVG(tiers) {
 
     parts.push(`<rect x="${(cx - bw / 2).toFixed(1)}" y="${yTop.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="3" fill="${col}"/>`);
 
-    // Margin label
-    const ly = t.marginPct >= 0 ? yTop - 6 : yTop + bh + 13;
-    parts.push(`<text x="${cx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" class="value-label" fill="${t.marginPct < 0 ? COLORS.red : COLORS.ink}">${fmtSignedPct(t.marginPct)}</text>`);
+    // Margin label (place inside bar near bottom for deep negative bars so it doesn't collide with x-axis labels)
+    const insideDeepNeg = clamped <= -30;
+    const ly = t.marginPct >= 0 ? yTop - 6 : insideDeepNeg ? yTop + bh - 8 : yTop + bh + 13;
+    const lFill = insideDeepNeg ? '#FFFFFF' : t.marginPct < 0 ? COLORS.red : COLORS.ink;
+    parts.push(`<text x="${cx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" class="value-label" fill="${lFill}">${fmtSignedPct(t.marginPct)}</text>`);
 
     // Tier label + total $ profit + line count below axis
     parts.push(`<text x="${cx.toFixed(1)}" y="${bot + 18}" text-anchor="middle" class="axis-label" font-weight="700" fill="${COLORS.ink}">${t.tier}</text>`);
